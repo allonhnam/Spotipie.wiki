@@ -35,7 +35,7 @@
 
 ### Day 8: Production README
 
--------------------------------------------------------------BONUS Features-------------------------------------------------------------------
+----------------------------------------------BONUS Features-------------------------------------------
 
 ### Day 9: Likes
 * Develop a feature allowing users to 'like' songs, albums, or playlists.
