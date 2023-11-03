@@ -17,7 +17,7 @@
 | `name`        | string    | not null, indexed, unique |
 | `duration`    | string    | not null                  |
 
-### 'artists`
+### `artists`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `artist_id `  | integer   | not null, primary key |
