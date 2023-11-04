@@ -3,8 +3,8 @@
 entities: {
   users: {
     1: {
-      id: 1
-      name: 'Luffy',
+      id: 1,
+      name: 'Luffy'
       }
     },
   playlists: {
