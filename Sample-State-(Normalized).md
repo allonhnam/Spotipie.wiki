@@ -38,7 +38,12 @@ entities: {
         duration: "2:39"
       },
   }
- }
+ },
+  ui: {
+    loading: false,
+    modal: false
+  },
+  errors: {}
 };
 
 ```
