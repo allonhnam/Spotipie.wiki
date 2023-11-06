@@ -40,10 +40,15 @@ entities: {
   }
  },
   ui: {
-    loading: false,
-    modal: false
+    loading: true/false,
+    modal: true/false
   },
-  errors: {}
+  errors: {
+    login: ["Incorrect login information."]
+  },
+  session: {
+    currentUserID: 7
+}
 };
 
 ```
