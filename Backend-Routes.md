@@ -9,7 +9,7 @@
 
 ### Tracks
 - `POST /api/tracks` — Create a new track.
-- `GET /api/tracks/:track_id` — Get a specific track by track_id.
+- `GET /api/tracks/:track_id` — Get a track by track_id.
 - `PATCH /api/tracks/:track_id` — Update track details by track_id.
 - `DELETE /api/tracks/:track_id` — Delete a track by track_id.
 - `GET /api/tracks` — Get a list of all tracks
