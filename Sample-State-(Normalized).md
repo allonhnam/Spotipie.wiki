@@ -9,30 +9,30 @@ entities: {
     },
   playlists: {
       11: {
-        playlist_id: 11,
-        user_id: 1,
+        playlistId: 11,
+        userId: 1,
         name: "Luffy's List"
       }
     },
   artists: {
       1: {
-        artist_id: 1,
+        artistId: 1,
         name: "Le Sserafim",
         genre: "Korean Pop"
       }
   },
   albums: {
       11: {
-        album_id: 11,
-        artist_id: 1,
+        albumId: 11,
+        artistId: 1,
         name: "Perfect Night",
         release_date: "2023-11-04"
       }
   },
   tracks: {
       4: {
-        track_id: 4,
-        album_id: 11,
+        trackId: 4,
+        albumId: 11,
         name: "Perfect Night",
         duration: "2:39"
       },
