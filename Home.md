@@ -4,7 +4,7 @@ Spotipie fuses the dynamic component of React with the simplicity of Ruby on Rai
 
 Spotipie Live
 
-* [Feature List (MVP)](Feature List)
+* [Feature List (MVP)]
 * Schema
 * Sample State (Normalized)
 * Backend Routes
