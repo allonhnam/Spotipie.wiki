@@ -24,7 +24,7 @@
 * `TrackShow`
 
 `/playlists/new`
-* `PlaylistForm`
+* `NewPlaylist`
 
 `/playlists/:playlistId`
 * `PlaylistShow`
