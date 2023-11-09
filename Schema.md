@@ -30,7 +30,7 @@
 * index on `title`
 * `playlist_id` references `playlists`
 * `album_id` references `albums`
-* `has_many :playlists`
+* `belongs_to :playlists`
 * `belongs_to :artist`
 * `belongs_to :album`
 
