@@ -3,7 +3,6 @@
 - `GET /api/users/:user_id` — Get a user by user_id.
 - `PATCH /api/users/:user_id` — Update user details by user_id.
 - `DELETE /api/users/:user_id` — Delete a user by user_id.
-- `GET /api/users` — Get a list of all users
 - `POST /api/session` — User login, create a session.
 - `DELETE /api/session` — User logout, destroy a session.
 
