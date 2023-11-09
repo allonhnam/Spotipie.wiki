@@ -7,10 +7,11 @@
 `/signup`
 * `SessionForm`
 
-`/home`
-* `UserIndex`
+`/Home`
+* `Home Page`
 * `Playlist`
-* `Track`
+   * `Create Playlist`
+   * `My Playlist`
 
 `/users/:userId`
 * `ProfileComponent`
