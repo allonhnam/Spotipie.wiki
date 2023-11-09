@@ -30,5 +30,5 @@
 * `PlaylistShow`
 
 `/playlists/:playlistId/edit`
-* PlaylistForm
+* `PlaylistForm`
 
