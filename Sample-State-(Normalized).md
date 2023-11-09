@@ -8,24 +8,23 @@ entities: {
       }
     },
   playlists: {
-      1: {
-        playlist_id: 1,
+      11: {
+        playlist_id: 11,
         user_id: 1,
         name: "Luffy's List"
       }
     },
-
   artists: {
-      2: {
-        artist_id: 2,
+      1: {
+        artist_id: 1,
         name: "Le Sserafim",
         genre: "Korean Pop"
       }
   },
   albums: {
-      3: {
-        album_id: 3,
-        artist_id: 2,
+      11: {
+        album_id: 11,
+        artist_id: 1,
         name: "Perfect Night",
         release_date: "2023-11-04"
       }
@@ -33,7 +32,7 @@ entities: {
   tracks: {
       4: {
         track_id: 4,
-        album_id: 3,
+        album_id: 11,
         name: "Perfect Night",
         duration: "2:39"
       },
@@ -46,9 +45,7 @@ entities: {
   errors: {
     login: ["Incorrect login information."]
   },
-  session: {
-    currentUserID: 7
+  session: { currentUserID: 7 }
 }
-};
 
 ```
