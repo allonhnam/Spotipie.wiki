@@ -19,7 +19,7 @@
 * Create a basic media player UI with play, pause, stop, skip, repeat functions, and shuffle.
 
 
-### Day 5: Playlist Management
+### Day 5: Playlist Management (CRUD)
 * Develop the ability for users to create their own playlists.
 * Implement features to add and remove songs from playlists.
 * Enable playlist editing such as adding and deleting playlists.
