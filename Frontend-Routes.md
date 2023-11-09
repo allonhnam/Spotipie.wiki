@@ -7,32 +7,20 @@
 `/signup`
 * `SessionForm`
 
-`/users`
+`/home`
 * `UserIndex`
+* `Playlist`
+* `Track`
 
 `/users/:userId`
 * `ProfileComponent`
 
-`/users/:userId/edit`
-* `UserForm`
-
-`/users/:userId/playlists`
-* `PlaylistIndex`
-
-`/tracks/:trackId`
-* `TrackShow`
-
 `/artists/:artistId`
 * `ArtistShow`
 
-`/artists/:artistId/albums`
-* `AlbumIndex`
-
 `/albums/:albumId`
 * `AlbumShow`
-
-`/albums/:albumId/tracks`
-* `TrackIndex`
+* `TrackShow`
 
 `/playlists/:playlistId`
 * `PlaylistShow`
