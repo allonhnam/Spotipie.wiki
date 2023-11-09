@@ -1,3 +1,7 @@
+# HTML
+- `GET /` - `StaticPagesController#FrontendIndex`
+
+# API Endpoints
 ### Users
 - `POST /api/users` — Create a new user.
 - `GET /api/users/:user_id` — Get a user by user_id.
