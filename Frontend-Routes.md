@@ -9,20 +9,26 @@
 
 `/Home`
 * `Home Page`
-* `Playlist`
+* `Side Bar`
    * `Create Playlist`
-   * `My Playlist`
+   * `My Library (My Playlist)`
 
 `/users/:userId`
 * `ProfileComponent`
-
-`/artists/:artistId`
-* `ArtistShow`
+* `Artists`
+   * `Albums`
+   * `Tracks`
 
 `/albums/:albumId`
 * `AlbumShow`
 * `TrackShow`
 
+`/playlists/new`
+* `PlaylistForm`
+
 `/playlists/:playlistId`
 * `PlaylistShow`
+
+`/playlists/:playlistId/edit`
+* PlaylistForm
 
