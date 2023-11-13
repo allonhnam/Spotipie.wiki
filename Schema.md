@@ -24,6 +24,7 @@
 | `playlist_id` | integer   | not null, foreign key  |
 | `title`       | string    | not null               |
 | `duration`    | string    | not null               |
+| `genre`       | string    | not null               |
 * index on `album_id, unique: true`
 * index on `id, unique: true`
 * index on `playlist_id, unique: true`
@@ -39,7 +40,7 @@
 |---------------|-----------|-----------------------|
 | `id `         | integer   | not null, primary key |
 | `name`        | string    | not null.             |
-| `genre`       | string    | not null              |
+
 * index on `id, unique: true`
 * index on `name`
 * `has_many :albums`
