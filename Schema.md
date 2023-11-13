@@ -50,7 +50,7 @@
 |----------------|-----------|-----------------------|
 | `album_id `    | integer   | not null, primary key |
 | `artist_id`    | integer   | not null, foreign key |
-| `name`         | string    | not null              |
+| `title`         | string    | not null              |
 | `release_date` | date      | not null              |
 * index on `album_id, unique: true`
 * has_many `:tracks`
