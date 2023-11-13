@@ -53,6 +53,7 @@
 | `artist_id`    | integer   | not null, foreign key |
 | `title`        | string    | not null              |
 | `year`         | integer   | not null              |
+| `img_url`      | integer   | not null              |
 * index on `album_id, unique: true`
 * has_many `:tracks`
 
